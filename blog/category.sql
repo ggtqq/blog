@@ -1,0 +1,5 @@
+INSERT INTO `category`(`id`, `name`, `pid`, `description`, `status`, `create_by`, `create_time`, `update_by`, `update_time`, `del_flag`) VALUES (1, 'java', -1, 'wsd', '0', NULL, NULL, NULL, NULL, 0);
+INSERT INTO `category`(`id`, `name`, `pid`, `description`, `status`, `create_by`, `create_time`, `update_by`, `update_time`, `del_flag`) VALUES (2, 'C++', -1, 'wsd', '0', NULL, NULL, NULL, NULL, 0);
+INSERT INTO `category`(`id`, `name`, `pid`, `description`, `status`, `create_by`, `create_time`, `update_by`, `update_time`, `del_flag`) VALUES (3, 'go', -1, 'wsd', '0', NULL, NULL, NULL, NULL, 0);
+INSERT INTO `category`(`id`, `name`, `pid`, `description`, `status`, `create_by`, `create_time`, `update_by`, `update_time`, `del_flag`) VALUES (4, 'php', -1, '世界最好的语言111', '1', 1, '2023-06-20 07:45:21', 1, '2023-06-20 07:49:29', 0);
+INSERT INTO `category`(`id`, `name`, `pid`, `description`, `status`, `create_by`, `create_time`, `update_by`, `update_time`, `del_flag`) VALUES (5, 'python', -1, 'wsd', '0', NULL, NULL, NULL, NULL, 0);
